@@ -1,3 +1,17 @@
-.venv/
-data/
+# Dataset Imagenette dan cache bobot pralatih
+/data/
+
+# Lingkungan Python lokal
+/.venv/
+
+# Cache Jupyter dan IPython
 .ipynb_checkpoints/
+.jupyter_cache/
+.ipython/
+
+# Checkpoint model
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
