@@ -1,0 +1,85 @@
+{
+  "experiment": "E2",
+  "architecture": "ShuffleNetV2 x1.0",
+  "initialization": "IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth",
+  "augmentation": false,
+  "results": [
+    {
+      "seed": 42,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.626400983000167,
+      "total_seconds": 86.26400983000167,
+      "peak_gpu_mib": 685.638671875,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 7,
+      "correct": 907,
+      "valid_top1": 0.9577613516367476,
+      "valid_macro_f1": 0.9573316667396196,
+      "checkpoint": "best_seed_42.pt"
+    },
+    {
+      "seed": 43,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.765117720888762,
+      "total_seconds": 78.88605948799886,
+      "peak_gpu_mib": 685.638671875,
+      "initial_lr": 0.0003,
+      "epochs_run": 9,
+      "best_epoch": 4,
+      "correct": 903,
+      "valid_top1": 0.9535374868004224,
+      "valid_macro_f1": 0.9529763599767873,
+      "checkpoint": "best_seed_43.pt"
+    },
+    {
+      "seed": 44,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.80821226400003,
+      "total_seconds": 88.0821226400003,
+      "peak_gpu_mib": 685.638671875,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 6,
+      "correct": 906,
+      "valid_top1": 0.9567053854276664,
+      "valid_macro_f1": 0.9561115121035352,
+      "checkpoint": "best_seed_44.pt"
+    }
+  ],
+  "metrics": {
+    "valid_top1": {
+      "mean": 0.9560014079549455,
+      "sample_sd": 0.0021981689540296998
+    },
+    "valid_macro_f1": {
+      "mean": 0.9554731796066473,
+      "sample_sd": 0.0022467255132815754
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "weight_decay": 0.0001,
+  "lr": 0.0003,
+  "batch_size": 64,
+  "max_epochs": 10,
+  "patience": 5,
+  "valid_batch_size": 64,
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

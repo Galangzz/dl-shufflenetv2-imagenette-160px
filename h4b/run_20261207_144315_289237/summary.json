@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "variant": "standard",
+      "max_epochs": 40,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 8.536249989714287,
+      "total_seconds": 179.26124978400003,
+      "peak_gpu_mib": 359.3525390625,
+      "initial_lr": 0.005,
+      "epochs_run": 21,
+      "best_epoch": 16,
+      "correct": 756,
+      "valid_top1": 0.7983104540654699,
+      "valid_macro_f1": 0.7979417392623213,
+      "checkpoint": "best_standard.pt",
+      "parameters": 1263854,
+      "gmac": 0.07342044
+    },
+    {
+      "variant": "custom",
+      "max_epochs": 40,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 4.8978794368421354,
+      "total_seconds": 93.05970930000058,
+      "peak_gpu_mib": 213.29833984375,
+      "initial_lr": 0.005,
+      "epochs_run": 19,
+      "best_epoch": 14,
+      "correct": 729,
+      "valid_top1": 0.7697993664202746,
+      "valid_macro_f1": 0.7669406440533071,
+      "checkpoint": "best_custom.pt",
+      "parameters": 679882,
+      "gmac": 0.03655264
+    }
+  ],
+  "profiles": {
+    "standard": {
+      "parameters": 1263854,
+      "gmac": 0.07342044
+    },
+    "custom": {
+      "parameters": 679882,
+      "gmac": 0.03655264
+    }
+  },
+  "seed": 42,
+  "weight_decay": 0.0001,
+  "lr": 0.005,
+  "batch_size": 32,
+  "max_epochs": 40,
+  "patience": 5,
+  "valid_batch_size": 64,
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

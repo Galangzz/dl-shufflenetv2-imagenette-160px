@@ -1,0 +1,176 @@
+{
+  "selected": {
+    "Base": {
+      "regime": "Base",
+      "max_epochs": 40,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 8.825438411692367,
+      "total_seconds": 229.46139870400157,
+      "peak_gpu_mib": 358.9560546875,
+      "initial_lr": 0.005,
+      "epochs_run": 26,
+      "best_epoch": 21,
+      "correct": 749,
+      "valid_top1": 0.7909186906019008,
+      "checkpoint": "best_base_max_epochs_40.pt"
+    },
+    "TL": {
+      "regime": "TL",
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.861991433299817,
+      "total_seconds": 88.61991433299818,
+      "peak_gpu_mib": 684.583984375,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 5,
+      "correct": 905,
+      "valid_top1": 0.955649419218585,
+      "checkpoint": "best_tl_max_epochs_10.pt"
+    }
+  },
+  "results": [
+    {
+      "regime": "Base",
+      "max_epochs": 20,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 8.61089746170589,
+      "total_seconds": 146.38525684900014,
+      "peak_gpu_mib": 359.3525390625,
+      "initial_lr": 0.005,
+      "epochs_run": 17,
+      "best_epoch": 12,
+      "correct": 741,
+      "valid_top1": 0.7824709609292503,
+      "checkpoint": "best_base_max_epochs_20.pt"
+    },
+    {
+      "regime": "Base",
+      "max_epochs": 40,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 8.825438411692367,
+      "total_seconds": 229.46139870400157,
+      "peak_gpu_mib": 358.9560546875,
+      "initial_lr": 0.005,
+      "epochs_run": 26,
+      "best_epoch": 21,
+      "correct": 749,
+      "valid_top1": 0.7909186906019008,
+      "checkpoint": "best_base_max_epochs_40.pt"
+    },
+    {
+      "regime": "Base",
+      "max_epochs": 60,
+      "batch_size": 32,
+      "status": "completed",
+      "mean_epoch_seconds": 8.877431125176425,
+      "total_seconds": 150.91632912799923,
+      "peak_gpu_mib": 358.9560546875,
+      "initial_lr": 0.005,
+      "epochs_run": 17,
+      "best_epoch": 12,
+      "correct": 729,
+      "valid_top1": 0.7697993664202746,
+      "checkpoint": "best_base_max_epochs_60.pt"
+    },
+    {
+      "regime": "TL",
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.861991433299817,
+      "total_seconds": 88.61991433299818,
+      "peak_gpu_mib": 684.583984375,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 5,
+      "correct": 905,
+      "valid_top1": 0.955649419218585,
+      "checkpoint": "best_tl_max_epochs_10.pt"
+    },
+    {
+      "regime": "TL",
+      "max_epochs": 20,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.876545083181885,
+      "total_seconds": 97.64199591500073,
+      "peak_gpu_mib": 684.583984375,
+      "initial_lr": 0.0003,
+      "epochs_run": 11,
+      "best_epoch": 6,
+      "correct": 901,
+      "valid_top1": 0.9514255543822597,
+      "checkpoint": "best_tl_max_epochs_20.pt"
+    },
+    {
+      "regime": "TL",
+      "max_epochs": 30,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.896988628818276,
+      "total_seconds": 97.86687491700104,
+      "peak_gpu_mib": 684.583984375,
+      "initial_lr": 0.0003,
+      "epochs_run": 11,
+      "best_epoch": 6,
+      "correct": 899,
+      "valid_top1": 0.9493136219640972,
+      "checkpoint": "best_tl_max_epochs_30.pt"
+    },
+    {
+      "regime": "TL",
+      "max_epochs": 50,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 8.880747670666702,
+      "total_seconds": 106.56897204800043,
+      "peak_gpu_mib": 684.583984375,
+      "initial_lr": 0.0003,
+      "epochs_run": 12,
+      "best_epoch": 7,
+      "correct": 901,
+      "valid_top1": 0.9514255543822597,
+      "checkpoint": "best_tl_max_epochs_50.pt"
+    }
+  ],
+  "recipes": {
+    "Base": {
+      "lr": 0.005,
+      "batch_size": 32
+    },
+    "TL": {
+      "lr": 0.0003,
+      "batch_size": 64
+    }
+  },
+  "epoch_limits": {
+    "Base": [
+      20,
+      40,
+      60
+    ],
+    "TL": [
+      10,
+      20,
+      30,
+      50
+    ]
+  },
+  "seed": 42,
+  "weight_decay": 0.0001,
+  "valid_batch_size": 64,
+  "patience": 5,
+  "tl_initialization": "IMAGENET1K_V1",
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

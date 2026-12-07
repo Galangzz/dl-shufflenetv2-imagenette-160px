@@ -1,0 +1,9 @@
+# Lingkungan eksperimen Imagenette dan notebook, Linux x86_64, Python 3.12
+jupyterlab>=4,<5
+ipykernel>=6,<8
+torch==2.5.1
+torchvision==0.20.1
+numpy>=1.26,<2
+pillow>=10,<12
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4

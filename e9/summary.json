@@ -1,0 +1,15 @@
+{
+  "seed": 2026,
+  "samples": 30,
+  "correct": 28,
+  "nonconstant_maps": 30,
+  "checkpoint_sha256": "9c0e4ba30987a84d72f1cceeccbc3be20bcaddabe9ff8d4bfbce00c1369d8035",
+  "target_layer": "stage4.3.branch2.5",
+  "target_class": "top-1 prediction",
+  "preprocess": "Resize short edge 182, CenterCrop 160, RGB, ImageNet normalization",
+  "device": "cuda",
+  "panels": [
+    "panel_01.png",
+    "panel_02.png"
+  ]
+}

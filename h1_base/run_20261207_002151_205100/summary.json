@@ -1,0 +1,41 @@
+{
+  "selected_lr": 0.005,
+  "selected_checkpoint": "best_lr_0.005.pt",
+  "results": [
+    {
+      "initial_lr": 0.001,
+      "epochs_run": 18,
+      "best_epoch": 13,
+      "correct": 673,
+      "valid_top1": 0.7106652587117213,
+      "checkpoint": "best_lr_0.001.pt"
+    },
+    {
+      "initial_lr": 0.002,
+      "epochs_run": 16,
+      "best_epoch": 11,
+      "correct": 676,
+      "valid_top1": 0.7138331573389651,
+      "checkpoint": "best_lr_0.002.pt"
+    },
+    {
+      "initial_lr": 0.005,
+      "epochs_run": 13,
+      "best_epoch": 8,
+      "correct": 704,
+      "valid_top1": 0.7434002111932418,
+      "checkpoint": "best_lr_0.005.pt"
+    }
+  ],
+  "seed": 42,
+  "batch_size": 64,
+  "max_epochs": 60,
+  "patience": 5,
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

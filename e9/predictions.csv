@@ -1,0 +1,31 @@
+sample_id,path,actual_wnid,actual,prediction,predicted_wnid,target_class,correct,confidence,map_nonconstant
+1,val/n01440764/n01440764_11762.JPEG,n01440764,tench,tench,n01440764,tench,True,0.9002944827079773,True
+2,val/n01440764/n01440764_21161.JPEG,n01440764,tench,tench,n01440764,tench,True,0.9096251130104065,True
+3,val/n01440764/n01440764_5911.JPEG,n01440764,tench,tench,n01440764,tench,True,0.9137101173400879,True
+4,val/n02102040/n02102040_5871.JPEG,n02102040,English springer,English springer,n02102040,English springer,True,0.8615813255310059,True
+5,val/n02102040/n02102040_7150.JPEG,n02102040,English springer,English springer,n02102040,English springer,True,0.893193781375885,True
+6,val/n02102040/n02102040_1450.JPEG,n02102040,English springer,English springer,n02102040,English springer,True,0.875055730342865,True
+7,val/n02979186/n02979186_15951.JPEG,n02979186,cassette player,cassette player,n02979186,cassette player,True,0.5262360572814941,True
+8,val/n02979186/n02979186_6172.JPEG,n02979186,cassette player,cassette player,n02979186,cassette player,True,0.886121392250061,True
+9,val/n02979186/n02979186_70.JPEG,n02979186,cassette player,cassette player,n02979186,cassette player,True,0.8549138307571411,True
+10,val/n03000684/n03000684_4062.JPEG,n03000684,chain saw,chain saw,n03000684,chain saw,True,0.9862474799156189,True
+11,val/n03000684/n03000684_2610.JPEG,n03000684,chain saw,chain saw,n03000684,chain saw,True,0.981965959072113,True
+12,val/n03000684/n03000684_4401.JPEG,n03000684,chain saw,chain saw,n03000684,chain saw,True,0.9816119074821472,True
+13,val/n03028079/n03028079_41342.JPEG,n03028079,church,French horn,n03394916,French horn,False,0.2865000069141388,True
+14,val/n03028079/n03028079_83412.JPEG,n03028079,church,chain saw,n03000684,chain saw,False,0.427883505821228,True
+15,val/n03028079/n03028079_9500.JPEG,n03028079,church,church,n03028079,church,True,0.9578006863594055,True
+16,val/n03394916/n03394916_9851.JPEG,n03394916,French horn,French horn,n03394916,French horn,True,0.8814249038696289,True
+17,val/n03394916/n03394916_42422.JPEG,n03394916,French horn,French horn,n03394916,French horn,True,0.510768473148346,True
+18,val/n03394916/n03394916_7602.JPEG,n03394916,French horn,French horn,n03394916,French horn,True,0.8989483714103699,True
+19,val/n03417042/n03417042_6130.JPEG,n03417042,garbage truck,garbage truck,n03417042,garbage truck,True,0.8542429804801941,True
+20,val/n03417042/n03417042_3192.JPEG,n03417042,garbage truck,garbage truck,n03417042,garbage truck,True,0.9312592148780823,True
+21,val/n03417042/n03417042_1981.JPEG,n03417042,garbage truck,garbage truck,n03417042,garbage truck,True,0.49103015661239624,True
+22,val/n03425413/ILSVRC2012_val_00001432.JPEG,n03425413,gas pump,gas pump,n03425413,gas pump,True,0.9356903433799744,True
+23,val/n03425413/n03425413_24881.JPEG,n03425413,gas pump,gas pump,n03425413,gas pump,True,0.8914073705673218,True
+24,val/n03425413/n03425413_1242.JPEG,n03425413,gas pump,gas pump,n03425413,gas pump,True,0.9278028607368469,True
+25,val/n03445777/n03445777_12490.JPEG,n03445777,golf ball,golf ball,n03445777,golf ball,True,0.8745488524436951,True
+26,val/n03445777/n03445777_2151.JPEG,n03445777,golf ball,golf ball,n03445777,golf ball,True,0.9001125693321228,True
+27,val/n03445777/n03445777_11822.JPEG,n03445777,golf ball,golf ball,n03445777,golf ball,True,0.9046195149421692,True
+28,val/n03888257/n03888257_34031.JPEG,n03888257,parachute,parachute,n03888257,parachute,True,0.9491239190101624,True
+29,val/n03888257/ILSVRC2012_val_00014381.JPEG,n03888257,parachute,parachute,n03888257,parachute,True,0.9342764019966125,True
+30,val/n03888257/n03888257_72591.JPEG,n03888257,parachute,parachute,n03888257,parachute,True,0.9688023924827576,True

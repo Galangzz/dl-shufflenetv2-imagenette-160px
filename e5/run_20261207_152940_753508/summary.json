@@ -1,0 +1,146 @@
+{
+  "experiment": "E5",
+  "architecture": "ShuffleNetV2 x1.0",
+  "initialization": "IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth",
+  "augmentation": [
+    "RandomResizedCrop(size=(160, 160), scale=(0.35, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)",
+    "RandomHorizontalFlip(p=0.5)",
+    "TrivialAugmentWide(num_magnitude_bins=31, interpolation=InterpolationMode.NEAREST, fill=None)",
+    "PILToTensor()",
+    "RandomErasing(p=0.25, scale=(0.02, 0.33), ratio=(0.3, 3.3), value=0, inplace=False)"
+  ],
+  "e4_summary": "e4/run_20261207_152207_140920/summary.json",
+  "profiles": {
+    "E4": {
+      "parameters": 1273714,
+      "gmac": 0.07727164
+    },
+    "E5": {
+      "parameters": 1276746,
+      "gmac": 0.07734588
+    }
+  },
+  "comparison": [
+    {
+      "seed": 42,
+      "e4_top1": 0.9176346356916578,
+      "e5_top1": 0.9239704329461457,
+      "delta_top1": 0.006335797254487852,
+      "e4_macro_f1": 0.9158187596560919,
+      "e5_macro_f1": 0.9222979726754449,
+      "delta_macro_f1": 0.006479213019352947
+    },
+    {
+      "seed": 43,
+      "e4_top1": 0.928194297782471,
+      "e5_top1": 0.9229144667370645,
+      "delta_top1": -0.0052798310454065245,
+      "e4_macro_f1": 0.9275841915425094,
+      "e5_macro_f1": 0.9218438633840261,
+      "delta_macro_f1": -0.005740328158483243
+    },
+    {
+      "seed": 44,
+      "e4_top1": 0.9376979936642027,
+      "e5_top1": 0.9376979936642027,
+      "delta_top1": 0.0,
+      "e4_macro_f1": 0.9368096135928108,
+      "e5_macro_f1": 0.9365825101169672,
+      "delta_macro_f1": -0.00022710347584353752
+    }
+  ],
+  "e4_metrics": {
+    "valid_top1": {
+      "mean": 0.9278423090461105,
+      "sample_sd": 0.010036309348386665
+    },
+    "valid_macro_f1": {
+      "mean": 0.9267375215971374,
+      "sample_sd": 0.01052100873231571
+    }
+  },
+  "mean_delta": {
+    "delta_top1": 0.00035198873636044237,
+    "delta_macro_f1": 0.00017059379500872218
+  },
+  "loader_workers": 4,
+  "results": [
+    {
+      "seed": 42,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 11.463833542200154,
+      "total_seconds": 114.63833542200155,
+      "peak_gpu_mib": 736.36279296875,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 9,
+      "correct": 875,
+      "valid_top1": 0.9239704329461457,
+      "valid_macro_f1": 0.9222979726754449,
+      "checkpoint": "best_seed_42.pt"
+    },
+    {
+      "seed": 43,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 11.729435284699502,
+      "total_seconds": 117.29435284699503,
+      "peak_gpu_mib": 736.36279296875,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 6,
+      "correct": 874,
+      "valid_top1": 0.9229144667370645,
+      "valid_macro_f1": 0.9218438633840261,
+      "checkpoint": "best_seed_43.pt"
+    },
+    {
+      "seed": 44,
+      "max_epochs": 10,
+      "batch_size": 64,
+      "status": "completed",
+      "mean_epoch_seconds": 11.811537658100132,
+      "total_seconds": 118.11537658100133,
+      "peak_gpu_mib": 736.36279296875,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 9,
+      "correct": 888,
+      "valid_top1": 0.9376979936642027,
+      "valid_macro_f1": 0.9365825101169672,
+      "checkpoint": "best_seed_44.pt"
+    }
+  ],
+  "metrics": {
+    "valid_top1": {
+      "mean": 0.928194297782471,
+      "sample_sd": 0.00824735974224565
+    },
+    "valid_macro_f1": {
+      "mean": 0.9269081153921461,
+      "sample_sd": 0.008381347670922249
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "weight_decay": 0.0001,
+  "lr": 0.0003,
+  "batch_size": 64,
+  "max_epochs": 10,
+  "patience": 5,
+  "valid_batch_size": 64,
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

@@ -1,0 +1,87 @@
+{
+  "selected": {
+    "Base": {
+      "regime": "Base",
+      "weight_decay": 0.0001,
+      "initial_lr": 0.005,
+      "epochs_run": 23,
+      "best_epoch": 18,
+      "correct": 737,
+      "valid_top1": 0.778247096092925,
+      "checkpoint": "best_base_wd_0.0001.pt"
+    },
+    "TL": {
+      "regime": "TL",
+      "weight_decay": 0.0001,
+      "initial_lr": 0.0003,
+      "epochs_run": 12,
+      "best_epoch": 7,
+      "correct": 898,
+      "valid_top1": 0.9482576557550159,
+      "checkpoint": "best_tl_wd_0.0001.pt"
+    }
+  },
+  "results": [
+    {
+      "regime": "Base",
+      "weight_decay": 0.0001,
+      "initial_lr": 0.005,
+      "epochs_run": 23,
+      "best_epoch": 18,
+      "correct": 737,
+      "valid_top1": 0.778247096092925,
+      "checkpoint": "best_base_wd_0.0001.pt"
+    },
+    {
+      "regime": "Base",
+      "weight_decay": 0.05,
+      "initial_lr": 0.005,
+      "epochs_run": 15,
+      "best_epoch": 10,
+      "correct": 711,
+      "valid_top1": 0.750791974656811,
+      "checkpoint": "best_base_wd_0.05.pt"
+    },
+    {
+      "regime": "TL",
+      "weight_decay": 0.0001,
+      "initial_lr": 0.0003,
+      "epochs_run": 12,
+      "best_epoch": 7,
+      "correct": 898,
+      "valid_top1": 0.9482576557550159,
+      "checkpoint": "best_tl_wd_0.0001.pt"
+    },
+    {
+      "regime": "TL",
+      "weight_decay": 0.05,
+      "initial_lr": 0.0003,
+      "epochs_run": 10,
+      "best_epoch": 5,
+      "correct": 898,
+      "valid_top1": 0.9482576557550159,
+      "checkpoint": "best_tl_wd_0.05.pt"
+    }
+  ],
+  "recipes": {
+    "Base": {
+      "lr": 0.005,
+      "max_epochs": 60
+    },
+    "TL": {
+      "lr": 0.0003,
+      "max_epochs": 20
+    }
+  },
+  "seed": 42,
+  "batch_size": 64,
+  "patience": 5,
+  "tl_initialization": "IMAGENET1K_V1",
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}

@@ -1,0 +1,51 @@
+{
+  "selected_lr": 0.0003,
+  "selected_checkpoint": "best_lr_0.0003.pt",
+  "results": [
+    {
+      "initial_lr": 0.0001,
+      "epochs_run": 12,
+      "best_epoch": 7,
+      "correct": 896,
+      "valid_top1": 0.9461457233368532,
+      "checkpoint": "best_lr_0.0001.pt"
+    },
+    {
+      "initial_lr": 0.0003,
+      "epochs_run": 12,
+      "best_epoch": 7,
+      "correct": 902,
+      "valid_top1": 0.9524815205913411,
+      "checkpoint": "best_lr_0.0003.pt"
+    },
+    {
+      "initial_lr": 0.001,
+      "epochs_run": 14,
+      "best_epoch": 9,
+      "correct": 896,
+      "valid_top1": 0.9461457233368532,
+      "checkpoint": "best_lr_0.001.pt"
+    },
+    {
+      "initial_lr": 0.002,
+      "epochs_run": 20,
+      "best_epoch": 16,
+      "correct": 893,
+      "valid_top1": 0.9429778247096093,
+      "checkpoint": "best_lr_0.002.pt"
+    }
+  ],
+  "seed": 42,
+  "batch_size": 64,
+  "max_epochs": 20,
+  "patience": 5,
+  "initialization": "IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth",
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "precision": "FP32",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "train_n": 8522,
+  "valid_n": 947,
+  "manifest_sha256": "6b9b613d9c36783cb43d97f6d186b6ae96142d95fb36ef9a62c511c58ca1961d"
+}
